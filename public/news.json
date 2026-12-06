@@ -1,9 +1,460 @@
 {
-  "generated_at": "2026-12-05T14:52:09.762817+00:00",
-  "period": "2026-12-05",
-  "count": 432,
+  "generated_at": "2026-12-06T14:51:01.492916+00:00",
+  "period": "2026-12-06",
+  "count": 456,
   "synthesis": null,
   "items": [
+    {
+      "id": "16b334f331c2",
+      "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+      "url": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T14:27:51+00:00",
+      "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 5.0,
+      "_score_reason": "fallback order",
+      "score": 5.0,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "04697d7ca870",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "stack_alt"
+      ],
+      "published_at": "2026-12-06T11:46:49+00:00",
+      "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.7,
+      "_score_reason": "fallback order",
+      "score": 4.7,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "6f67cf085122",
+      "title": "How we sped up Forester by 10x",
+      "url": "https://www.forester-notes.org/K9UX/",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T10:25:27+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.4,
+      "_score_reason": "fallback order",
+      "score": 4.4,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "ebda03a03674",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T07:53:47+00:00",
+      "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 5.0,
+      "_score_reason": "fallback order",
+      "score": 5.0,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "128bdda1b284",
+      "title": "Designing for Maintenance: The Long Life of Buildings After Completion",
+      "url": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T07:30:00+00:00",
+      "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 5.0,
+      "_score_reason": "fallback order",
+      "score": 5.0,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "c4ff683abf46",
+      "title": "Embedded Rust from Scratch",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T06:52:30+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.1,
+      "_score_reason": "fallback order",
+      "score": 4.1,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "7b05d87738c0",
+      "title": "Aseprite Model Maker 3D",
+      "url": "https://puszke.itch.io/asepritemodelmaker",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T06:13:39+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.8,
+      "_score_reason": "fallback order",
+      "score": 3.8,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "cb3512ee766d",
+      "title": "Tiny House R / KMD Architekten AG",
+      "url": "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T06:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.7,
+      "_score_reason": "fallback order",
+      "score": 4.7,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "4fdd9096efda",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T05:37:18+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.7,
+      "_score_reason": "fallback order",
+      "score": 4.7,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "69e95d2568fa",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "domain": "business_market",
+      "categories": [
+        "good_news",
+        "future_watch"
+      ],
+      "published_at": "2026-12-06T05:30:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.4,
+      "_score_reason": "fallback order",
+      "score": 4.4,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "70b5eceb070f",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T04:03:56+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.1,
+      "_score_reason": "fallback order",
+      "score": 4.1,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "f3a88a140ead",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T02:14:12+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.8,
+      "_score_reason": "fallback order",
+      "score": 3.8,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "8c88f9a4f1dc",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T02:03:12+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.5,
+      "_score_reason": "fallback order",
+      "score": 3.5,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "88318955cad2",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-06T00:06:28+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.2,
+      "_score_reason": "fallback order",
+      "score": 3.2,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "3806cfff2d50",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T23:13:03+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.9,
+      "_score_reason": "fallback order",
+      "score": 2.9,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "e380a832f02c",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "good_news"
+      ],
+      "published_at": "2026-12-05T21:54:51+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.5,
+      "_score_reason": "fallback order",
+      "score": 3.5,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "6386224be353",
+      "title": "Minisign 2 is here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T21:49:17+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.2,
+      "_score_reason": "fallback order",
+      "score": 3.2,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "336d35d3a1d7",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T21:31:51+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.6,
+      "_score_reason": "fallback order",
+      "score": 2.6,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "fb0f1ea668ba",
+      "title": "Community Pavilion / studio sādrśya",
+      "url": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T21:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.4,
+      "_score_reason": "fallback order",
+      "score": 4.4,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "a7a54d5b0f1d",
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "source": "Lobste.rs",
+      "domain": "dev_stack",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T20:14:36+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.9,
+      "_score_reason": "fallback order",
+      "score": 2.9,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "fcdf71baed3d",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T19:30:07+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.3000000000000003,
+      "_score_reason": "fallback order",
+      "score": 2.3000000000000003,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "5a7dfd93e380",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T17:22:31+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.0,
+      "_score_reason": "fallback order",
+      "score": 2.0,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "d6a3c5bab78c",
+      "title": "House in Sanjo / Tato Architects",
+      "url": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T17:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.1,
+      "_score_reason": "fallback order",
+      "score": 4.1,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "dff4b0ca0394",
+      "title": "House A / Uso estudio",
+      "url": "https://www.archdaily.com/1189744/house-a-uso-estudio",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T16:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.8,
+      "_score_reason": "fallback order",
+      "score": 3.8,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "d9c02f03c10f",
+      "title": "Odiseo Gastronomic and Leisure Center / Clavel Arquitectos",
+      "url": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.5,
+      "_score_reason": "fallback order",
+      "score": 3.5,
+      "score_reason": "fallback order"
+    },
     {
       "id": "d300153fd514",
       "title": "The Ups and Downs of Robot Sounds",
@@ -41,6 +492,24 @@
       "score_reason": "fallback order"
     },
     {
+      "id": "adb96391edcc",
+      "title": "Studio 4 / Gil Mello Arquitetura",
+      "url": "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.2,
+      "_score_reason": "fallback order",
+      "score": 3.2,
+      "score_reason": "fallback order"
+    },
+    {
       "id": "a8ab63241f06",
       "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
       "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
@@ -56,6 +525,24 @@
       "_score": 4.7,
       "_score_reason": "fallback order",
       "score": 4.7,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "b064c32ab664",
+      "title": "CL Residence / Jaime Arena",
+      "url": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+      "source": "ArchDaily",
+      "domain": "architecture",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-05T11:00:00+00:00",
+      "lang": "en",
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.9,
+      "_score_reason": "fallback order",
+      "score": 2.9,
       "score_reason": "fallback order"
     },
     {
@@ -89,6 +576,24 @@
       "lang": "en",
       "status": "selected",
       "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "_score": 5.0,
+      "_score_reason": "fallback order",
+      "score": 5.0,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "870ba9272c2f",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "domain": "ai",
+      "categories": [
+        "future_watch"
+      ],
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 5.0,
       "_score_reason": "fallback order",
       "score": 5.0,
@@ -781,8 +1286,12 @@
       ],
       "published_at": "2026-12-04T14:33:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.7000000000000002,
+      "_score_reason": "fallback order",
+      "score": 1.7000000000000002,
+      "score_reason": "fallback order"
     },
     {
       "id": "d3f625687d2f",
@@ -813,8 +1322,12 @@
       ],
       "published_at": "2026-12-04T14:00:01+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.4000000000000004,
+      "_score_reason": "fallback order",
+      "score": 1.4000000000000004,
+      "score_reason": "fallback order"
     },
     {
       "id": "a8694d5702bd",
@@ -1007,8 +1520,12 @@
       ],
       "published_at": "2026-12-04T12:30:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.1,
+      "_score_reason": "fallback order",
+      "score": 1.1,
+      "score_reason": "fallback order"
     },
     {
       "id": "7632482e2c0f",
@@ -1057,8 +1574,12 @@
       ],
       "published_at": "2026-12-04T12:00:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 0.7999999999999998,
+      "_score_reason": "fallback order",
+      "score": 0.7999999999999998,
+      "score_reason": "fallback order"
     },
     {
       "id": "19bc795dc5b7",
@@ -1090,7 +1611,7 @@
       "published_at": "2026-12-04T10:33:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f3230ef9ef81",
@@ -1122,7 +1643,7 @@
       "published_at": "2026-12-04T08:20:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "907348ab36b1",
@@ -1155,7 +1676,7 @@
       "published_at": "2026-12-04T08:13:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2e0056ae50bc",
@@ -1192,6 +1713,20 @@
       "_score_reason": "fallback order",
       "score": 5.0,
       "score_reason": "fallback order"
+    },
+    {
+      "id": "353e69089d12",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-04T01:36:36+00:00",
+      "lang": "en",
+      "status": "raw",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "9b38e0b54407",
@@ -2323,10 +2858,10 @@
       "published_at": "2026-12-02T14:42:54+00:00",
       "lang": "fr",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 0.7999999999999998,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.6,
       "_score_reason": "fallback order",
-      "score": 0.7999999999999998,
+      "score": 2.6,
       "score_reason": "fallback order"
     },
     {
@@ -2340,8 +2875,12 @@
       ],
       "published_at": "2026-12-02T14:05:07+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.3000000000000003,
+      "_score_reason": "fallback order",
+      "score": 2.3000000000000003,
+      "score_reason": "fallback order"
     },
     {
       "id": "270d585fba62",
@@ -2354,11 +2893,11 @@
       ],
       "published_at": "2026-12-02T12:04:37+00:00",
       "lang": "en",
-      "status": "archived",
-      "fetched_at": "2026-12-04T06:31:56.569566+00:00",
-      "_score": 2.6,
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 5.0,
       "_score_reason": "fallback order",
-      "score": 2.6,
+      "score": 5.0,
       "score_reason": "fallback order"
     },
     {
@@ -2372,11 +2911,11 @@
       ],
       "published_at": "2026-12-02T12:00:00+00:00",
       "lang": "en",
-      "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 2.0,
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.7,
       "_score_reason": "fallback order",
-      "score": 2.0,
+      "score": 4.7,
       "score_reason": "fallback order"
     },
     {
@@ -2391,7 +2930,7 @@
       "published_at": "2026-12-02T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "919da8b071c8",
@@ -2404,11 +2943,11 @@
       ],
       "published_at": "2026-12-02T09:00:00+00:00",
       "lang": "en",
-      "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.7000000000000002,
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.4,
       "_score_reason": "fallback order",
-      "score": 1.7000000000000002,
+      "score": 4.4,
       "score_reason": "fallback order"
     },
     {
@@ -2422,11 +2961,11 @@
       ],
       "published_at": "2026-12-02T08:58:00+00:00",
       "lang": "en",
-      "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.4000000000000004,
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.1,
       "_score_reason": "fallback order",
-      "score": 1.4000000000000004,
+      "score": 4.1,
       "score_reason": "fallback order"
     },
     {
@@ -2440,25 +2979,11 @@
       ],
       "published_at": "2026-12-02T05:00:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
-    },
-    {
-      "id": "395ef68e91e7",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "domain": "ai",
-      "categories": [
-        "general"
-      ],
-      "published_at": "2026-12-02T01:05:00+00:00",
-      "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.1,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.0,
       "_score_reason": "fallback order",
-      "score": 1.1,
+      "score": 2.0,
       "score_reason": "fallback order"
     },
     {
@@ -2472,11 +2997,11 @@
       ],
       "published_at": "2026-12-02T01:00:00+00:00",
       "lang": "en",
-      "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 0.7999999999999998,
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.8,
       "_score_reason": "fallback order",
-      "score": 0.7999999999999998,
+      "score": 3.8,
       "score_reason": "fallback order"
     },
     {
@@ -2490,8 +3015,26 @@
       ],
       "published_at": "2026-12-02T00:00:00+00:00",
       "lang": "en",
+      "status": "selected",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.5,
+      "_score_reason": "fallback order",
+      "score": 3.5,
+      "score_reason": "fallback order"
+    },
+    {
+      "id": "722f76b75392",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "source": "HackerNews",
+      "domain": "business_market",
+      "categories": [
+        "general"
+      ],
+      "published_at": "2026-12-01T22:32:34+00:00",
+      "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "acebe2062714",
@@ -2504,8 +3047,12 @@
       ],
       "published_at": "2026-12-01T19:17:08+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.2,
+      "_score_reason": "fallback order",
+      "score": 3.2,
+      "score_reason": "fallback order"
     },
     {
       "id": "fdd770edc1b1",
@@ -2519,7 +3066,7 @@
       "published_at": "2026-12-01T19:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "67196461e34d",
@@ -2532,8 +3079,12 @@
       ],
       "published_at": "2026-12-01T17:01:46+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.9,
+      "_score_reason": "fallback order",
+      "score": 2.9,
+      "score_reason": "fallback order"
     },
     {
       "id": "957ec146a54a",
@@ -2546,8 +3097,12 @@
       ],
       "published_at": "2026-12-01T16:58:29+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.6,
+      "_score_reason": "fallback order",
+      "score": 2.6,
+      "score_reason": "fallback order"
     },
     {
       "id": "9dffb15a4c5f",
@@ -2561,7 +3116,7 @@
       "published_at": "2026-12-01T15:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "3a73377aa4a3",
@@ -2574,8 +3129,12 @@
       ],
       "published_at": "2026-12-01T15:00:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.3000000000000003,
+      "_score_reason": "fallback order",
+      "score": 2.3000000000000003,
+      "score_reason": "fallback order"
     },
     {
       "id": "47cd3970ef33",
@@ -2588,8 +3147,12 @@
       ],
       "published_at": "2026-12-01T14:03:14+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.7000000000000002,
+      "_score_reason": "fallback order",
+      "score": 1.7000000000000002,
+      "score_reason": "fallback order"
     },
     {
       "id": "0e829b8269bc",
@@ -2603,7 +3166,7 @@
       "published_at": "2026-12-01T14:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a2ed34448d00",
@@ -2616,8 +3179,12 @@
       ],
       "published_at": "2026-12-01T13:00:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.0,
+      "_score_reason": "fallback order",
+      "score": 2.0,
+      "score_reason": "fallback order"
     },
     {
       "id": "d3ee03e284b3",
@@ -2631,10 +3198,10 @@
       "published_at": "2026-12-01T12:02:04+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 3.8,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.7,
       "_score_reason": "fallback order",
-      "score": 3.8,
+      "score": 4.7,
       "score_reason": "fallback order"
     },
     {
@@ -2648,8 +3215,12 @@
       ],
       "published_at": "2026-12-01T12:00:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.7000000000000002,
+      "_score_reason": "fallback order",
+      "score": 1.7000000000000002,
+      "score_reason": "fallback order"
     },
     {
       "id": "3525699842eb",
@@ -2662,8 +3233,12 @@
       ],
       "published_at": "2026-12-01T10:25:16+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.4000000000000004,
+      "_score_reason": "fallback order",
+      "score": 1.4000000000000004,
+      "score_reason": "fallback order"
     },
     {
       "id": "e9b0d9a646d7",
@@ -2677,7 +3252,7 @@
       "published_at": "2026-12-01T10:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6f084b9d8edf",
@@ -2690,8 +3265,12 @@
       ],
       "published_at": "2026-12-01T08:44:23+00:00",
       "lang": "fr",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.4000000000000004,
+      "_score_reason": "fallback order",
+      "score": 1.4000000000000004,
+      "score_reason": "fallback order"
     },
     {
       "id": "e0d99bae4e2b",
@@ -2705,7 +3284,7 @@
       "published_at": "2026-11-30T21:25:45+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "5c8000ce10ad",
@@ -2718,8 +3297,12 @@
       ],
       "published_at": "2026-11-30T19:25:53+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.1,
+      "_score_reason": "fallback order",
+      "score": 1.1,
+      "score_reason": "fallback order"
     },
     {
       "id": "d40bd2b93e5d",
@@ -2733,7 +3316,7 @@
       "published_at": "2026-11-30T18:38:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "aa264be3daeb",
@@ -2747,10 +3330,10 @@
       "published_at": "2026-11-30T17:45:16+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 3.5,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.4,
       "_score_reason": "fallback order",
-      "score": 3.5,
+      "score": 4.4,
       "score_reason": "fallback order"
     },
     {
@@ -2764,8 +3347,12 @@
       ],
       "published_at": "2026-11-30T17:30:00+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.1,
+      "_score_reason": "fallback order",
+      "score": 1.1,
+      "score_reason": "fallback order"
     },
     {
       "id": "b50052021b1a",
@@ -2778,8 +3365,12 @@
       ],
       "published_at": "2026-11-30T17:07:20+00:00",
       "lang": "fr",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 0.7999999999999998,
+      "_score_reason": "fallback order",
+      "score": 0.7999999999999998,
+      "score_reason": "fallback order"
     },
     {
       "id": "f02326d01436",
@@ -2792,8 +3383,12 @@
       ],
       "published_at": "2026-11-30T17:00:54+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 0.7999999999999998,
+      "_score_reason": "fallback order",
+      "score": 0.7999999999999998,
+      "score_reason": "fallback order"
     },
     {
       "id": "6bba74c4a376",
@@ -2808,7 +3403,7 @@
       "published_at": "2026-11-30T16:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "daff7cc46cf9",
@@ -2822,10 +3417,10 @@
       "published_at": "2026-11-30T13:00:30+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 3.2,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 4.1,
       "_score_reason": "fallback order",
-      "score": 3.2,
+      "score": 4.1,
       "score_reason": "fallback order"
     },
     {
@@ -2840,10 +3435,10 @@
       "published_at": "2026-11-30T12:03:29+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 2.9,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.8,
       "_score_reason": "fallback order",
-      "score": 2.9,
+      "score": 3.8,
       "score_reason": "fallback order"
     },
     {
@@ -2858,7 +3453,7 @@
       "published_at": "2026-11-30T08:11:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "7d2d8064b94c",
@@ -2873,7 +3468,7 @@
       "published_at": "2026-11-29T20:21:25+00:00",
       "lang": "fr",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "d788b68443fb",
@@ -2887,7 +3482,7 @@
       "published_at": "2026-11-29T14:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "ab8c58248908",
@@ -2955,7 +3550,7 @@
       "published_at": "2026-11-29T08:05:11+00:00",
       "lang": "fr",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "45eaae713289",
@@ -2987,7 +3582,7 @@
       "published_at": "2026-11-28T15:39:29+00:00",
       "lang": "fr",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "0357deefd682",
@@ -3001,7 +3596,7 @@
       "published_at": "2026-11-28T14:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "b6a5cee97c95",
@@ -3141,7 +3736,7 @@
       "published_at": "2026-11-27T14:00:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a3bf705fdb15",
@@ -3191,7 +3786,7 @@
       "published_at": "2026-11-27T09:44:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "09410a217371",
@@ -3332,7 +3927,7 @@
       "published_at": "2026-11-27T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a9a9e1183cdd",
@@ -3346,7 +3941,7 @@
       "published_at": "2026-11-26T14:00:02+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "bacf1389cf53",
@@ -3378,7 +3973,7 @@
       "published_at": "2026-11-26T10:04:20+00:00",
       "lang": "fr",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "1fcdbabd38e1",
@@ -3483,7 +4078,7 @@
       "published_at": "2026-11-25T16:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "50ea1df00a57",
@@ -3497,7 +4092,7 @@
       "published_at": "2026-11-25T15:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "d18800fde84e",
@@ -3548,7 +4143,7 @@
       "published_at": "2026-11-25T12:30:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "599365cac3d8",
@@ -3652,7 +4247,7 @@
       "published_at": "2026-11-25T05:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "64779ae928a2",
@@ -3684,10 +4279,10 @@
       "published_at": "2026-11-24T19:38:09+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 2.6,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.5,
       "_score_reason": "fallback order",
-      "score": 2.6,
+      "score": 3.5,
       "score_reason": "fallback order"
     },
     {
@@ -3703,10 +4298,10 @@
       "published_at": "2026-11-24T16:30:54+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 2.3000000000000003,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 3.2,
       "_score_reason": "fallback order",
-      "score": 2.3000000000000003,
+      "score": 3.2,
       "score_reason": "fallback order"
     },
     {
@@ -3721,7 +4316,7 @@
       "published_at": "2026-11-24T16:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "26ec2b297914",
@@ -3735,7 +4330,7 @@
       "published_at": "2026-11-24T13:07:53+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f2f6306568bb",
@@ -3749,7 +4344,7 @@
       "published_at": "2026-11-24T07:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "620171c0e296",
@@ -3763,7 +4358,7 @@
       "published_at": "2026-11-24T06:52:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "4260980a42a0",
@@ -3777,7 +4372,7 @@
       "published_at": "2026-11-23T17:21:12+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "39d193b8654c",
@@ -3791,7 +4386,7 @@
       "published_at": "2026-11-23T16:59:40+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "db4105d17ac0",
@@ -4094,7 +4689,7 @@
       "published_at": "2026-11-20T12:30:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "7e3e423acf86",
@@ -4306,10 +4901,10 @@
       "published_at": "2026-11-19T21:22:20+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 2.0,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.9,
       "_score_reason": "fallback order",
-      "score": 2.0,
+      "score": 2.9,
       "score_reason": "fallback order"
     },
     {
@@ -4360,7 +4955,7 @@
       "published_at": "2026-11-19T16:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "57d7a37f32b5",
@@ -4374,7 +4969,7 @@
       "published_at": "2026-11-19T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "96499c1a568a",
@@ -4388,7 +4983,7 @@
       "published_at": "2026-11-19T11:18:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "556aee5cf74a",
@@ -4420,7 +5015,7 @@
       "published_at": "2026-11-18T23:25:25+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "c48ae9425ed1",
@@ -4434,7 +5029,7 @@
       "published_at": "2026-11-18T22:31:35+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "88e5a492fec0",
@@ -4466,7 +5061,7 @@
       "published_at": "2026-11-18T21:35:43+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2d3bb8f13d73",
@@ -4499,10 +5094,10 @@
       "published_at": "2026-11-18T19:17:12+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.7000000000000002,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.6,
       "_score_reason": "fallback order",
-      "score": 1.7000000000000002,
+      "score": 2.6,
       "score_reason": "fallback order"
     },
     {
@@ -4517,7 +5112,7 @@
       "published_at": "2026-11-18T18:13:42+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2967c6249596",
@@ -4531,7 +5126,7 @@
       "published_at": "2026-11-18T12:30:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "0a25269fdcdc",
@@ -4563,7 +5158,7 @@
       "published_at": "2026-11-18T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "40bfe8eb29d9",
@@ -4577,7 +5172,7 @@
       "published_at": "2026-11-18T05:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "c077b9eec9aa",
@@ -4591,10 +5186,10 @@
       "published_at": "2026-11-18T02:52:04+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.4000000000000004,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.3000000000000003,
       "_score_reason": "fallback order",
-      "score": 1.4000000000000004,
+      "score": 2.3000000000000003,
       "score_reason": "fallback order"
     },
     {
@@ -4609,10 +5204,10 @@
       "published_at": "2026-11-17T19:12:02+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 1.1,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 2.0,
       "_score_reason": "fallback order",
-      "score": 1.1,
+      "score": 2.0,
       "score_reason": "fallback order"
     },
     {
@@ -4628,7 +5223,7 @@
       "published_at": "2026-11-17T18:29:29+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "d2c032fc5829",
@@ -4642,7 +5237,7 @@
       "published_at": "2026-11-17T18:20:40+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "c02504ada983",
@@ -4656,7 +5251,7 @@
       "published_at": "2026-11-17T16:52:17+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "428bc2a5d6fc",
@@ -4670,7 +5265,7 @@
       "published_at": "2026-11-17T12:20:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "ed717fb40b0b",
@@ -4684,7 +5279,7 @@
       "published_at": "2026-11-17T10:11:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "8b9992ccbab8",
@@ -4698,7 +5293,7 @@
       "published_at": "2026-11-16T23:45:44+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f1aed732817f",
@@ -4713,10 +5308,10 @@
       "published_at": "2026-11-16T19:52:21+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
-      "_score": 0.7999999999999998,
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.7000000000000002,
       "_score_reason": "fallback order",
-      "score": 0.7999999999999998,
+      "score": 1.7000000000000002,
       "score_reason": "fallback order"
     },
     {
@@ -4731,7 +5326,7 @@
       "published_at": "2026-11-16T17:01:35+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "c4133d3c4648",
@@ -4745,7 +5340,7 @@
       "published_at": "2026-11-16T12:43:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "78e99e01fe21",
@@ -4759,97 +5354,7 @@
       "published_at": "2026-11-16T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
-    },
-    {
-      "id": "7a0ca8d41b54",
-      "title": "Memory management in 40 major C projects, a survey",
-      "url": "https://theconsensus.dev/p/2026/11/08/c-memory-management-survey.html",
-      "source": "Lobste.rs",
-      "domain": "dev_stack",
-      "categories": [
-        "general"
-      ],
-      "published_at": "2026-11-15T12:50:03+00:00",
-      "lang": "en",
-      "status": "selected",
-      "fetched_at": "2026-11-15T13:06:39.808939+00:00",
-      "_score": 5.0,
-      "_score_reason": "fallback order",
-      "score": 5.0,
-      "score_reason": "fallback order"
-    },
-    {
-      "id": "ec707d87ee49",
-      "title": "Anthropic Outlines Its AI-Powered Code Review Process for Claude Code",
-      "url": "https://www.infoq.com/news/2026/11/claude-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "domain": "business_market",
-      "categories": [
-        "future_watch"
-      ],
-      "published_at": "2026-11-15T09:55:00+00:00",
-      "lang": "en",
-      "status": "selected",
-      "fetched_at": "2026-11-15T13:06:39.808939+00:00",
-      "_score": 5.0,
-      "_score_reason": "fallback order",
-      "score": 5.0,
-      "score_reason": "fallback order"
-    },
-    {
-      "id": "6d95b9305b83",
-      "title": "cursor:pointer on buttons",
-      "url": "https://blog.kizu.dev/cursors/",
-      "source": "Lobste.rs",
-      "domain": "dev_stack",
-      "categories": [
-        "general"
-      ],
-      "published_at": "2026-11-15T09:15:40+00:00",
-      "lang": "en",
-      "status": "selected",
-      "fetched_at": "2026-11-15T13:06:39.808939+00:00",
-      "_score": 4.7,
-      "_score_reason": "fallback order",
-      "score": 4.7,
-      "score_reason": "fallback order"
-    },
-    {
-      "id": "34bf1776feb8",
-      "title": "OkiDoki Matcha Bar / Dobrochna Rajcic",
-      "url": "https://www.archdaily.com/1188229/okidoki-matcha-bar",
-      "source": "ArchDaily",
-      "domain": "architecture",
-      "categories": [
-        "general"
-      ],
-      "published_at": "2026-11-15T06:00:00+00:00",
-      "lang": "en",
-      "status": "selected",
-      "fetched_at": "2026-11-15T13:06:39.808939+00:00",
-      "_score": 5.0,
-      "_score_reason": "fallback order",
-      "score": 5.0,
-      "score_reason": "fallback order"
-    },
-    {
-      "id": "e109a4e996ba",
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/11/upcoming-speaking-engagements-62.html",
-      "source": "Schneier on Security",
-      "domain": "security",
-      "categories": [
-        "future_watch"
-      ],
-      "published_at": "2026-11-14T17:02:39+00:00",
-      "lang": "en",
-      "status": "selected",
-      "fetched_at": "2026-11-15T13:06:39.808939+00:00",
-      "_score": 5.0,
-      "_score_reason": "fallback order",
-      "score": 5.0,
-      "score_reason": "fallback order"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a4b8c4ba6818",
@@ -4863,7 +5368,7 @@
       "published_at": "2026-11-13T21:00:25+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "03a6c1f0b617",
@@ -4877,7 +5382,7 @@
       "published_at": "2026-11-13T00:20:16+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2f136928bb89",
@@ -4891,7 +5396,7 @@
       "published_at": "2026-11-12T23:16:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "26091da555d6",
@@ -4905,7 +5410,7 @@
       "published_at": "2026-11-12T21:31:57+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "454af483986c",
@@ -4919,7 +5424,7 @@
       "published_at": "2026-11-12T18:00:50+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "9cf8bbc5fcb0",
@@ -4933,7 +5438,7 @@
       "published_at": "2026-11-12T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a29bdb614c93",
@@ -4946,8 +5451,12 @@
       ],
       "published_at": "2026-11-11T18:06:01+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.4000000000000004,
+      "_score_reason": "fallback order",
+      "score": 1.4000000000000004,
+      "score_reason": "fallback order"
     },
     {
       "id": "4944c60e0261",
@@ -4961,7 +5470,7 @@
       "published_at": "2026-11-11T15:35:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "694eabc1713e",
@@ -4975,7 +5484,7 @@
       "published_at": "2026-11-11T05:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "df3fc5e931d7",
@@ -4989,7 +5498,7 @@
       "published_at": "2026-11-11T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "cd21f33e2e3d",
@@ -5002,8 +5511,12 @@
       ],
       "published_at": "2026-11-10T21:55:03+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 1.1,
+      "_score_reason": "fallback order",
+      "score": 1.1,
+      "score_reason": "fallback order"
     },
     {
       "id": "98cef5a62bb6",
@@ -5017,7 +5530,7 @@
       "published_at": "2026-11-10T20:52:56+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a74a16bc1e5b",
@@ -5031,7 +5544,7 @@
       "published_at": "2026-11-10T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "90cd497d056e",
@@ -5045,7 +5558,7 @@
       "published_at": "2026-11-10T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2a58e85a4711",
@@ -5059,8 +5572,12 @@
       ],
       "published_at": "2026-11-09T17:42:25+00:00",
       "lang": "en",
-      "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "status": "archived",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
+      "_score": 0.7999999999999998,
+      "_score_reason": "fallback order",
+      "score": 0.7999999999999998,
+      "score_reason": "fallback order"
     },
     {
       "id": "82d2ed030493",
@@ -5076,7 +5593,7 @@
       "published_at": "2026-11-09T15:00:08+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2202cfbb63fb",
@@ -5090,7 +5607,7 @@
       "published_at": "2026-11-09T09:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "fdd17397d5e1",
@@ -5104,7 +5621,7 @@
       "published_at": "2026-11-05T16:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "7543ee8beb8b",
@@ -5118,7 +5635,7 @@
       "published_at": "2026-11-05T04:36:17+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "b2e8c5a52362",
@@ -5132,7 +5649,7 @@
       "published_at": "2026-11-05T00:09:57+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "28058186e640",
@@ -5146,7 +5663,7 @@
       "published_at": "2026-11-04T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "957f56d221d9",
@@ -5160,7 +5677,7 @@
       "published_at": "2026-11-03T18:00:35+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6c4cd744eafd",
@@ -5174,7 +5691,7 @@
       "published_at": "2026-11-03T02:24:31+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "972c00ec3ce6",
@@ -5188,7 +5705,7 @@
       "published_at": "2026-11-03T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2e9e52017892",
@@ -5202,7 +5719,7 @@
       "published_at": "2026-11-02T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "5893d261b148",
@@ -5216,7 +5733,7 @@
       "published_at": "2026-10-30T10:44:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "8a1c9b6f8141",
@@ -5230,7 +5747,7 @@
       "published_at": "2026-10-28T15:32:04+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "a7d32fd9e177",
@@ -5244,7 +5761,7 @@
       "published_at": "2026-10-27T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "0c8875675ddb",
@@ -5258,7 +5775,7 @@
       "published_at": "2026-10-26T18:30:01+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "13c19f704af8",
@@ -5272,7 +5789,7 @@
       "published_at": "2026-10-26T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f12efa701a0c",
@@ -5287,7 +5804,7 @@
       "published_at": "2026-10-26T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6419f10e5f72",
@@ -5301,7 +5818,7 @@
       "published_at": "2026-10-23T17:00:59+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "558ec63972ea",
@@ -5316,7 +5833,7 @@
       "published_at": "2026-10-23T13:50:51+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "00f5034e86d6",
@@ -5330,7 +5847,7 @@
       "published_at": "2026-10-22T21:22:48+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "8651e625050e",
@@ -5344,7 +5861,7 @@
       "published_at": "2026-10-21T15:26:07+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "7eed0e52ea57",
@@ -5358,7 +5875,7 @@
       "published_at": "2026-10-21T09:56:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2803520e89fe",
@@ -5372,7 +5889,7 @@
       "published_at": "2026-10-21T09:00:00+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 2.6,
       "_score_reason": "fallback order",
       "score": 2.6,
@@ -5391,7 +5908,7 @@
       "published_at": "2026-10-21T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "60033869a8d1",
@@ -5405,7 +5922,7 @@
       "published_at": "2026-10-20T05:55:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "1d3deecbac07",
@@ -5419,7 +5936,7 @@
       "published_at": "2026-10-20T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "13066b3f35a4",
@@ -5433,7 +5950,7 @@
       "published_at": "2026-10-19T17:50:24+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "1f5b4f3065bd",
@@ -5447,7 +5964,7 @@
       "published_at": "2026-10-19T13:48:56+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f12d330112b2",
@@ -5461,7 +5978,7 @@
       "published_at": "2026-10-16T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "77c55eb317c1",
@@ -5475,7 +5992,7 @@
       "published_at": "2026-10-16T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6403eb37ae03",
@@ -5489,7 +6006,7 @@
       "published_at": "2026-10-15T10:09:41+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f9b0ebba1b5c",
@@ -5503,7 +6020,7 @@
       "published_at": "2026-10-15T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6f44ed419e95",
@@ -5517,7 +6034,7 @@
       "published_at": "2026-10-14T14:22:49+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "8f4f9a3e82b7",
@@ -5531,7 +6048,7 @@
       "published_at": "2026-10-14T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "5b4e3a37ec8b",
@@ -5545,7 +6062,7 @@
       "published_at": "2026-10-08T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2f398eb34dfb",
@@ -5559,7 +6076,7 @@
       "published_at": "2026-10-08T12:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "06536619b1b3",
@@ -5573,7 +6090,7 @@
       "published_at": "2026-10-08T08:32:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f0e7a2794927",
@@ -5587,7 +6104,7 @@
       "published_at": "2026-10-07T17:50:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "9eedc49a2881",
@@ -5601,7 +6118,7 @@
       "published_at": "2026-10-06T10:21:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "eb4de5b44841",
@@ -5615,7 +6132,7 @@
       "published_at": "2026-10-02T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2fedc9ef1524",
@@ -5630,7 +6147,7 @@
       "published_at": "2026-10-02T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "1f3323f48dae",
@@ -5644,7 +6161,7 @@
       "published_at": "2026-10-01T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "21d314616067",
@@ -5658,7 +6175,7 @@
       "published_at": "2026-09-30T19:35:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "1bac0de7d3ed",
@@ -5672,7 +6189,7 @@
       "published_at": "2026-09-28T12:47:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-09-28",
@@ -5953,7 +6470,7 @@
       "published_at": "2026-09-24T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-09-21",
@@ -6239,7 +6756,7 @@
       "published_at": "2026-09-16T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-09-14",
@@ -6437,7 +6954,7 @@
       "published_at": "2026-09-11T20:38:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-09-10",
@@ -6533,7 +7050,7 @@
       "published_at": "2026-09-10T09:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-09-07",
@@ -6819,7 +7336,7 @@
       "published_at": "2026-09-02T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "934f40584f17",
@@ -6833,7 +7350,7 @@
       "published_at": "2026-09-01T22:48:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "forecast_2026-09-01",
@@ -7324,7 +7841,7 @@
       "published_at": "2026-08-24T15:32:15+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-08-24",
@@ -7890,7 +8407,7 @@
       "published_at": "2026-08-12T13:40:34+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 2.3000000000000003,
       "_score_reason": "fallback order",
       "score": 2.3000000000000003,
@@ -7909,7 +8426,7 @@
       "published_at": "2026-08-12T09:04:45+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-08-10",
@@ -8202,7 +8719,7 @@
       "published_at": "2026-08-04T14:45:31+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-08-03",
@@ -8406,7 +8923,7 @@
       "published_at": "2026-08-03T09:00:33+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 2.0,
       "_score_reason": "fallback order",
       "score": 2.0,
@@ -8559,7 +9076,7 @@
       "published_at": "2026-07-31T10:00:27+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 1.7000000000000002,
       "_score_reason": "fallback order",
       "score": 1.7000000000000002,
@@ -8577,7 +9094,7 @@
       "published_at": "2026-07-30T14:58:47+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-07-30",
@@ -8673,7 +9190,7 @@
       "published_at": "2026-07-29T09:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "0c79fe1b15fa",
@@ -8687,7 +9204,7 @@
       "published_at": "2026-07-27T12:51:51+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-07-27",
@@ -9171,7 +9688,7 @@
       "published_at": "2026-07-17T13:35:25+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-07-16",
@@ -9533,7 +10050,7 @@
       "published_at": "2026-07-09T09:20:06+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-07-06",
@@ -10206,7 +10723,7 @@
       "published_at": "2026-06-23T15:29:52+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2479ac08a18c",
@@ -10220,7 +10737,7 @@
       "published_at": "2026-06-19T12:18:14+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "synthesis_ai_2026-06-18",
@@ -11069,7 +11586,7 @@
       "published_at": "2026-05-21T18:00:05+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2def2497093c",
@@ -11083,7 +11600,7 @@
       "published_at": "2026-05-15T17:00:48+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 1.4000000000000004,
       "_score_reason": "fallback order",
       "score": 1.4000000000000004,
@@ -11102,7 +11619,7 @@
       "published_at": "2026-05-07T16:01:21+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "ee45267d9207",
@@ -11116,7 +11633,7 @@
       "published_at": "2026-05-05T15:49:11+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "f9568cc33d47",
@@ -11130,7 +11647,7 @@
       "published_at": "2026-05-04T10:00:13+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 1.1,
       "_score_reason": "fallback order",
       "score": 1.1,
@@ -11148,7 +11665,7 @@
       "published_at": "2026-04-09T09:45:29+00:00",
       "lang": "en",
       "status": "archived",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00",
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00",
       "_score": 0.7999999999999998,
       "_score_reason": "fallback order",
       "score": 0.7999999999999998,
@@ -11166,7 +11683,7 @@
       "published_at": "2026-03-26T10:30:05+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "dd22089e8484",
@@ -11180,7 +11697,7 @@
       "published_at": "2026-03-25T16:17:11+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "3f7e6ba1870a",
@@ -11194,7 +11711,7 @@
       "published_at": "2026-02-26T16:02:36+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "28856fc1bd29",
@@ -11208,7 +11725,7 @@
       "published_at": "2026-02-24T13:00:02+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "2df87f065d16",
@@ -11222,7 +11739,7 @@
       "published_at": "2026-02-18T23:25:52+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "64d3a2e566ae",
@@ -11236,7 +11753,7 @@
       "published_at": "2026-02-16T10:00:30+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "eae2560d1141",
@@ -11250,7 +11767,7 @@
       "published_at": "2026-02-12T17:07:24+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "7117b280fceb",
@@ -11264,7 +11781,7 @@
       "published_at": "2025-08-19T16:03:19+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "6895a2b05ece",
@@ -11278,7 +11795,7 @@
       "published_at": "2025-06-04T14:00:29+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "23b7d3c194cc",
@@ -11292,7 +11809,7 @@
       "published_at": "2024-11-16T16:46:15+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "cae179043c8d",
@@ -11307,7 +11824,7 @@
       "published_at": "2024-09-09T17:28:48+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     },
     {
       "id": "63efe9a3386a",
@@ -11321,7 +11838,7 @@
       "published_at": "0001-01-01T00:00:00+00:00",
       "lang": "en",
       "status": "raw",
-      "fetched_at": "2026-12-05T14:51:43.135609+00:00"
+      "fetched_at": "2026-12-06T14:50:36.219068+00:00"
     }
   ]
 }
